@@ -62,7 +62,7 @@ const char* AP_SSID   = "SoilMonitor";   // fallback hotspot
 const char* AP_PASS   = "soil1234";      // min 8 chars
 const char* HOSTNAME  = "soilmon";       // -> http://soilmon.local
 
-const int  PIN_SENSOR       = 34;        // ADC1 pin
+const int  PIN_SENSOR       = 14;        // ADC1 pin
 const int  PIN_RELAY        = 26;
 const bool RELAY_ACTIVE_LOW = true;
 
